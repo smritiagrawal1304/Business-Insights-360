@@ -1,171 +1,155 @@
-📊 Business Insights 360 – Enterprise BI Solution
-🔎 Overview
+# 📊 Business Insights 360
 
-Designed and built a 360° Business Intelligence solution in Power BI for Atliq Technologies to replace fragmented reporting with a centralized, decision-ready analytics platform.
+## 🔗 Live Dashboard
+[Business Insights 360](https://1drv.ms/u/c/e9b28e3655084c33/IQDhSVJkQ1-gTJQ0I4Lu8ywFAQvD5CXNgS0OG8wYHtgYfoM?e=cQaOdO)
 
-The dashboard integrates Finance, Sales, Marketing, Supply Chain, and Executive KPIs to enable scalable, data-driven decision-making.
+---
 
-🎯 Problem Statement
+## 📌 Overview
+
+Business Insights 360 is an end-to-end Business Intelligence solution built in **Power BI** for Atliq Technologies.
+
+The objective was to replace fragmented reporting with a centralized, scalable, and decision-ready analytics platform integrating Finance, Sales, Marketing, Supply Chain, and Executive KPIs.
+
+---
+
+## 🎯 Problem Statement
 
 The organization lacked:
 
-Standardized P&L visibility
-
-Customer and product profitability tracking
-
-Forecast accuracy monitoring
-
-Regional and channel-level performance transparency
-
-Executive-ready KPI consolidation
+- Standardized P&L visibility
+- Customer and product profitability tracking
+- Forecast accuracy monitoring
+- Regional and channel-level performance transparency
+- Executive-ready KPI consolidation
 
 This resulted in delayed decisions, margin leakage, and inventory inefficiencies.
 
-📌 Dashboard Architecture
+---
 
-Data Source: MySQL
+# 📂 Dashboard Views
 
-Model: Star Schema
+---
 
-ETL: Power Query
+## 🏦 Finance View
 
-Metrics Layer: DAX (Time Intelligence, YoY, Benchmarking, Variance)
+### 🔎 View Objective  
+Provide structured profitability diagnostics through a dynamic Profit & Loss framework.
 
-Performance Optimization: DAX Studio
+### 📈 Key Components
+- Full Profit & Loss Statement (Revenue → COGS → Net Profit)
+- Net Sales, Gross Margin %, Net Profit %
+- Benchmark comparison (vs Last Year / Target)
+- Regional & Segment contribution analysis
+- Top/Bottom Customers by Net Sales
 
-📊 Dashboard Views
-🏦 Finance View – P&L & Margin Diagnostics
+### 💼 Business Value
+Enabled margin-level analysis instead of static revenue tracking and exposed cost drivers impacting Net Profit %.
 
-Objective: Identify profit drivers and margin erosion.
+---
 
-Full Profit & Loss statement (Revenue → COGS → Net Profit)
+## 🛒 Sales View
 
-Benchmark comparison (vs LY / Target)
+### 🔎 View Objective  
+Analyze revenue quality and customer/product profitability distribution.
 
-Segment & Region contribution
+### 📈 Key Components
+- Customer Performance (Net Sales vs GM%)
+- Product Performance tracking
+- Performance Matrix (High Revenue / High Margin quadrant analysis)
+- Unit Economics breakdown
 
-Top/Bottom performers by Net Sales
+### 💼 Business Value
+Identified high-revenue but low-margin accounts affecting overall profitability and enabled strategic account prioritization.
 
-Outcome: Enabled structured margin analysis instead of static financial reporting.
+---
 
-🛒 Sales View – Revenue Quality Analysis
+## 📢 Marketing View
 
-Objective: Distinguish high-revenue vs high-profit customers.
+### 🔎 View Objective  
+Evaluate sustainable growth across segments and markets.
 
-Customer & Product performance tracking
+### 📈 Key Components
+- Segment-level Net Sales, GM%, Net Profit %
+- Dual-filter profitability matrix
+- Operational Expense impact via Waterfall analysis
+- Region/Market performance comparison
 
-Performance Matrix (Net Sales vs GM%)
+### 💼 Business Value
+Highlighted segments with revenue growth but declining profitability, supporting pricing and portfolio optimization decisions.
 
-Unit economics breakdown
+---
 
-Outcome: Identified high-revenue but low-margin accounts impacting profitability.
+## 🚚 Supply Chain View
 
-📢 Marketing View – Growth vs Profit Trade-offs
+### 🔎 View Objective  
+Improve forecast reliability and inventory efficiency.
 
-Objective: Evaluate sustainable growth.
+### 📈 Key Components
+- Forecast Accuracy %
+- Net Error & Absolute Error
+- Monthly forecast trend diagnostics
+- Risk classification (Out of Stock / Excess Inventory)
 
-Segment-level profitability analysis
+### 💼 Business Value
+Detected forecast deviation patterns leading to working capital inefficiencies and stock imbalance risks.
 
-Net Profit % vs Gross Margin %
+---
 
-Waterfall analysis for operational cost impact
+## 👔 Executive View
 
-Outcome: Highlighted segments with revenue growth but declining profitability.
+### 🔎 View Objective  
+Deliver consolidated, decision-ready KPIs for leadership.
 
-🚚 Supply Chain View – Forecast & Risk Intelligence
+### 📈 Key Components
+- Net Sales, GM%, Net Profit %
+- Revenue by Division & Channel
+- Sub-zone profitability analysis
+- Year-over-Year performance tracking
 
-Objective: Improve inventory efficiency.
+### 💼 Business Value
+Reduced dependency on multiple reports and enabled faster executive decision-making.
 
-Forecast Accuracy %
+---
 
-Net Error & Absolute Error
+# 🚀 Business Impact
 
-Monthly trend diagnostics
+- Exposed margin compression despite significant revenue growth
+- Identified high-revenue regions with negative Net Profit due to cost structures
+- Detected stock-out and excess inventory risks from forecast inaccuracies
+- Enabled customer portfolio optimization through quadrant analysis
+- Automated reporting workflow, improving decision velocity
 
-Risk classification (Out of Stock / Excess Inventory)
+---
 
-Outcome: Identified forecast deviation patterns driving stock imbalances.
+# 🏗 Dashboard Architecture
 
-👔 Executive View – Strategic KPI Layer
+- **Data Source:** MySQL
+- **Data Model:** Star Schema
+- **ETL:** Power Query
+- **Metrics Layer:** DAX (Time Intelligence, YoY Variance, Benchmarking)
+- **Performance Optimization:** DAX Studio
 
-Objective: Provide leadership with actionable insights.
+---
 
-Net Sales, GM%, Net Profit%
+# 🧠 Analytical Competencies Demonstrated
 
-Revenue by Division & Channel
+- KPI Design & Metric Standardization
+- Variance & Benchmark Analysis
+- Profitability Diagnostics
+- Forecast Accuracy Measurement
+- Quadrant-Based Segmentation
+- Executive-Level Data Storytelling
+- End-to-End BI Lifecycle Ownership
 
-Sub-zone profitability analysis
+---
 
-YoY performance tracking
+# 🛠 Tools & Technologies
 
-Outcome: Reduced executive reporting dependency on multiple data sources.
+- Power BI
+- MySQL
+- Power Query
+- DAX
+- DAX Studio
 
-🚀 Business Impact
 
-This solution delivered the following analytical value:
-
-📈 1. Revenue vs Profit Visibility
-
-Revenue increased significantly YoY, but Net Profit % declined — exposing margin compression and operational inefficiencies.
-
-→ Enabled leadership to shift focus from top-line growth to bottom-line optimization.
-
-💰 2. Margin Leakage Identification
-
-High-revenue regions (e.g., APAC) showed negative profitability due to operational cost structures.
-
-→ Provided data foundation for cost restructuring and pricing evaluation.
-
-📦 3. Inventory Risk Detection
-
-Forecast inaccuracies led to:
-
-Stock-outs in certain segments
-
-Excess inventory in others
-
-→ Supported working capital optimization initiatives.
-
-🎯 4. Customer Portfolio Optimization
-
-Quadrant analysis revealed:
-
-High revenue, low margin accounts
-
-Low revenue, high margin niche customers
-
-→ Enabled strategic account prioritization.
-
-⏱ 5. Reporting Efficiency
-
-Replaced manual reporting workflows with automated, dynamic dashboards.
-
-→ Reduced reporting turnaround time and improved decision velocity.
-
-🧠 Analytical Competencies Demonstrated
-
-KPI Design & Metric Standardization
-
-Variance & Benchmark Analysis
-
-Profitability Diagnostics
-
-Forecast Accuracy Measurement
-
-Quadrant-Based Segmentation
-
-Executive-Level Data Storytelling
-
-Data Model Optimization
-
-🛠 Tools & Technologies
-
-Power BI
-
-MySQL
-
-Power Query
-
-DAX
-
-DAX Studio
